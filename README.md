@@ -1,6 +1,7 @@
 # Automata and Compiler Design
 
 This repository contains Python implementations of important concepts from Automata Theory.
+To view the code explanation : https://drive.google.com/file/d/1a627zU01b7fc-scp7xXOyKzEoMRfJsCI/view?usp=sharing
 
 ## Programs Included
 
